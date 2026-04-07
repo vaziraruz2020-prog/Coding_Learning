@@ -1,0 +1,63 @@
+@use "../colors" as c;
+
+.info {
+  display: flex;
+  &__imgANDgift {
+    margin-right: 50px;
+  }
+  &__gift {
+    position: relative;
+    bottom: 135px;
+    left: 30px;
+    background: c.$accent-2;
+    border-radius: 20px;
+    padding: 0px 20px;
+    width: 299px;
+    height: 108px;
+    display: flex;
+    a {
+      position: relative;
+      top: 10px;
+    }
+    &-text {
+      margin-top: 5px;
+      color: #fff9f4;
+      width: 175px;
+      margin-left: 10px;
+    }
+  }
+  &__title {
+    line-height: 82%;
+    // padding-top: 15px;
+    margin-bottom: 20px;
+  }
+  &__p {
+    line-height: 150%;
+    margin-bottom: 30px;
+  }
+  &__text {
+    line-height: 150%;
+    margin-bottom: 40px;
+  }
+  &__blocks {
+    display: grid;
+    grid-template: repeat(2, 130px) / 332px 300px;
+    row-gap: 10px;
+  }
+  &__block {
+    svg {
+      width: 60px;
+      height: 60px;
+    }
+    display: flex;
+    align-items: center;
+    background: c.$fon;
+    border-radius: 20px;
+    padding: 29px 25px;
+    width: 300px;
+    &-text {
+      margin-left: 20px;
+      line-height: 150%;
+    }
+  }
+}

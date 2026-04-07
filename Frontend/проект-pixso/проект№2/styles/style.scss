@@ -1,0 +1,88 @@
+@use "importer" as i;
+@use "sass:color";
+@use "sass:string";
+@use "sass:math";
+
+// Header
+
+.header {
+  height: 721px;
+  background: url(../Images/1/png/fotor-20260324183731.png);
+  &__top {
+    margin-bottom: 50px;
+    &-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 20px;
+    }
+  }
+  &__nav {
+    &-list {
+      display: flex;
+    }
+    &-item {
+      margin-right: 40px;
+      &:last-child {
+        margin: 0px;
+      }
+    }
+    &-link {
+      white-space: nowrap;
+    }
+  }
+
+  &__body-inner {
+    display: flex;
+    // justify-content: space-between;
+  }
+  &__content {
+    margin-right: 140px;
+    padding-top: 82px;
+  }
+  &__p1 {
+    margin-bottom: 20px;
+    color: i.$accent-2;
+    svg {
+      position: relative;
+      bottom: 3px;
+    }
+  }
+  &__title {
+    width: 600px;
+    font-size: 74px;
+    line-height: 82%;
+    font-weight: 400;
+    margin-bottom: 30px;
+  }
+  &__p2 {
+    width: 360px;
+    line-height: 150%;
+    margin-bottom: 40px;
+  }
+  &__button {
+    display: flex;
+    position: relative;
+    z-index: 2;
+    bottom: 110px;
+    left: 325px;
+    a {
+      svg {
+        border-radius: 50%;
+        transition: 0.5s;
+        position: relative;
+        bottom: 0px;
+        &:hover {
+          box-shadow: 0px 0px 0px 10px #ffe0cb57;
+        }
+      }
+    }
+    p {
+      margin-left: 10px;
+      width: 115px;
+      line-height: 150%;
+    }
+  }
+}
+
+// Footer

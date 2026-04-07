@@ -1,0 +1,20 @@
+{
+  "name": "project2",
+  "version": "1.0.0",
+  "description": "project number 2",
+  "license": "ISC",
+  "author": "Suharik",
+  "type": "commonjs",
+  "main": "index.html",
+  "scripts": {
+    "start": "sass --watch styles:public/css",
+    "help": "sass --help",
+    "serve": "parcel serve --dist-dir output"
+  },
+  "dependencies": {
+    "sass": "^1.98.0"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  }
+}

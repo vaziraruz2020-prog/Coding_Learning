@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="4f1099f4-3ca3-4874-8d4c-c4ca6c4d1879" name="Изменения" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="HTML File" />
+        <option value="SCSS File" />
+        <option value="JavaScript File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0
+}</component>
+  <component name="ProjectId" id="39JDmtc61vO1bgo0bInxrIu4RJP" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+    <option name="showMembers" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;full.screen.before.presentation.mode&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
+    &quot;list.type.of.created.stylesheet&quot;: &quot;SCSS&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;C:\\Program Files\\JetBrains\\WebStorm 2025.3.2\\plugins\\javascript-plugin\\jsLanguageServicesImpl\\external&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\sanch\Desktop\Искандер\Программирование\Frontend\Frontend_start\Верстка\scripts" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-WS-253.30387.83" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Задача по умолчанию">
+      <changelist id="4f1099f4-3ca3-4874-8d4c-c4ca6c4d1879" name="Изменения" comment="" />
+      <created>1770405442140</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1770405442140</updated>
+      <workItem from="1770405443425" duration="278000" />
+      <workItem from="1770405786696" duration="232000" />
+      <workItem from="1770406048929" duration="93000" />
+      <workItem from="1770450377196" duration="9895000" />
+      <workItem from="1770540939686" duration="625000" />
+      <workItem from="1770648991375" duration="9268000" />
+      <workItem from="1770828567969" duration="3898000" />
+      <workItem from="1770877972293" duration="726000" />
+      <workItem from="1770880320770" duration="9171000" />
+      <workItem from="1770993806932" duration="7392000" />
+      <workItem from="1771162869499" duration="9118000" />
+      <workItem from="1771218637728" duration="3207000" />
+      <workItem from="1771253868388" duration="1216000" />
+      <workItem from="1771257852224" duration="1607000" />
+      <workItem from="1771304756962" duration="481000" />
+      <workItem from="1771342059459" duration="1732000" />
+      <workItem from="1771345646635" duration="949000" />
+      <workItem from="1771349671546" duration="15000" />
+      <workItem from="1771390957496" duration="495000" />
+      <workItem from="1771477367060" duration="1469000" />
+      <workItem from="1771561040137" duration="5476000" />
+      <workItem from="1771602731998" duration="738000" />
+      <workItem from="1771650164188" duration="2055000" />
+      <workItem from="1771917459468" duration="594000" />
+      <workItem from="1772036742678" duration="595000" />
+      <workItem from="1772211478551" duration="1524000" />
+      <workItem from="1772462234577" duration="604000" />
+      <workItem from="1772964841179" duration="1331000" />
+      <workItem from="1775486626608" duration="1792000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
