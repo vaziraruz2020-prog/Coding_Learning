@@ -1,35 +1,16 @@
-num1 = int(input('Введите число: '))
+a = input("Enter the first number, that smaller than 10^10: ")
 
-if num1 > 10 and num1 % 2 == 0:
-    print('Число больше 10 и четное')
-elif num1 > 10 and num1 % 2 != 0:
-    print('Число больше 10 и нечетное')
-elif num1 < 10 and num1 % 2 == 0:
-    print('Число меньше 10 и четное')
+if a >= 10**10:
+  print("variable has to be smaller than 10^10!!!")
 else:
-    print('Число меньше 10 и нечетное')
+  a = a
 
-# while num1 >= 0:
-#     print(num1)
-#     num1 -=1assasasa
-# while num1 < 5:
-#     print(num1)
-#     num1 +=1
+b = input("Enter the second number, that smaller than 10^10: ")
 
-# while num1 > 0 :
-#     num1 -=1
-#     if num1 != 3:asdasdasdasd
-#         print(num1)
-#     else:asdasd
-#         break 
+if b >= 10**10:
+  print("variable has to be smaller than 10^10!!!")
+else:
+  b = b
 
-str1 = 'HelloHell'
-
-for i in range(len(str1)):
-    print(str1[i])
-
-list1 = [1,2,3,4,5,6,7,8,9]
-
-
-for i in range(len(list1)):
-    print(i,' : ',list1[i])
+c = a + b
+print(c)
